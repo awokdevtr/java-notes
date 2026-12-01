@@ -6,6 +6,7 @@ linki. Günde 2 kez otomatik olarak yeni bir konu eklenir.
 
 ## Konular
 
+- [bounded-type-parameters](bounded-type-parameters/README.md) — Generic tip parametrelerinde `T extends Comparable<T>` gibi bir üst sınır tanımlayarak derleyiciye `T` üzerinde o sınırın metotlarını çağırma hakkı vermek, `&` ile birden fazla sınır (en fazla bir sınıf, gerisi arayüz) tanımlama ve bunun wildcard'lardan (`? extends`/`? super`) farkı
 - [optional-primitive-types](optional-primitive-types/README.md) — `IntStream`/`LongStream`/`DoubleStream` terminal operasyonlarının (`max()`, `average()` gibi) autoboxing'den kaçınmak için `Optional<T>` yerine `OptionalInt`/`OptionalLong`/`OptionalDouble` döndürmesi ve bu tiplerin `Optional<T>` ile ilişkisiz olup `map`/`filter` gibi zincirleme metotlara sahip olmaması
 - [random-generator-interface](random-generator-interface/README.md) — Java 17 ile gelen `java.util.random.RandomGenerator` arayüzünün `java.util.Random`'ı farklı algoritmalar (`Xoshiro256PlusPlus`, `L64X128MixRandom` gibi) arasında ortak bir sözleşme altında değiştirilebilir kılması, `RandomGeneratorFactory.of(isim)` ile algoritma seçimi ve `StreamableGenerator.rngs(n)` ile paralel akışlar için bağımsız üreticiler türetme
 - [nanotime-vs-currentmillis](nanotime-vs-currentmillis/README.md) — `System.nanoTime()`'ın sadece aynı JVM içindeki iki ölçüm arasındaki farkı anlamlı kılan monoton bir sayaç olması, `System.currentTimeMillis()`'in takvim saatine bağlı olup sistem saati değişiminden etkilenmesi ve hangisinin süre ölçümü, hangisinin zaman damgası için doğru olduğu
