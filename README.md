@@ -6,6 +6,7 @@ linki. Günde 2 kez otomatik olarak yeni bir konu eklenir.
 
 ## Konular
 
+- [bitwise-vs-logical-operators](bitwise-vs-logical-operators/README.md) — `&`/`|` (bitwise) ile `&&`/`||` (mantıksal) operatörlerin `boolean` ifadelerde aynı doğruluk tablosunu üretmesi ama `&&`/`||`'nin kısa devre (short-circuit) yaparak sağ operandı atlayabilmesi, `&`/`|` ise her iki operandı da koşulsuz değerlendirdiği için yan etkili veya `null` kontrolü içeren sağ taraflarda `NullPointerException` riski doğurması
 - [spliterator-basics](spliterator-basics/README.md) — `java.util.Spliterator` ile bir koleksiyonu `tryAdvance` ile sırayla tüketme ve `trySplit` ile paralel `Stream`'lerin iş parçacıkları arasında bölünebilmesi için kaynağı ikiye ayırma
 - [stream-peek-debugging](stream-peek-debugging/README.md) — `Stream.peek()` ile bir zincirin ara adımlarını veriyi değiştirmeden gözlemleme, bunun yalnızca terminal operasyon çağrıldığında (ve sadece `lazy` değerlendirme sırasında) çalışması ve `count()` gibi bazı terminal operasyonların ara adımları tamamen atlayabilmesi
 - [dynamic-proxy](dynamic-proxy/README.md) — `java.lang.reflect.Proxy.newProxyInstance` ile bir arayüzü uygulayan sınıfı derleme zamanında yazmadan çalışma zamanında üretmek, her metot çağrısını tek bir `InvocationHandler.invoke` metoduna yönlendirmek ve gerçek nesneye devrederek (delegation) loglama/önbellekleme gibi çapraz kesen davranışlar eklemek
